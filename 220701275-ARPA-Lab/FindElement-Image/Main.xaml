@@ -1,0 +1,157 @@
+<Activity mc:Ignorable="sap sap2010" x:Class="Main" VisualBasic.Settings="{x:Null}" sap2010:WorkflowViewState.IdRef="ActivityBuilder_1" xmlns="http://schemas.microsoft.com/netfx/2009/xaml/activities" xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" xmlns:sap="http://schemas.microsoft.com/netfx/2009/xaml/activities/presentation" xmlns:sap2010="http://schemas.microsoft.com/netfx/2010/xaml/activities/presentation" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:sco="clr-namespace:System.Collections.ObjectModel;assembly=System.Private.CoreLib" xmlns:ui="http://schemas.uipath.com/workflow/activities" xmlns:uix="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <TextExpression.NamespacesForImplementation>
+    <sco:Collection x:TypeArguments="x:String">
+      <x:String>System.Activities</x:String>
+      <x:String>System.Activities.Statements</x:String>
+      <x:String>System.Activities.Expressions</x:String>
+      <x:String>System.Activities.Validation</x:String>
+      <x:String>System.Activities.XamlIntegration</x:String>
+      <x:String>Microsoft.VisualBasic</x:String>
+      <x:String>Microsoft.VisualBasic.Activities</x:String>
+      <x:String>System</x:String>
+      <x:String>System.Collections</x:String>
+      <x:String>System.Collections.Generic</x:String>
+      <x:String>System.Collections.ObjectModel</x:String>
+      <x:String>System.Data</x:String>
+      <x:String>System.Diagnostics</x:String>
+      <x:String>System.Drawing</x:String>
+      <x:String>System.IO</x:String>
+      <x:String>System.Linq</x:String>
+      <x:String>System.Net.Mail</x:String>
+      <x:String>System.Xml</x:String>
+      <x:String>System.Xml.Linq</x:String>
+      <x:String>UiPath.Core</x:String>
+      <x:String>UiPath.Core.Activities</x:String>
+      <x:String>System.Windows.Markup</x:String>
+      <x:String>GlobalVariablesNamespace</x:String>
+      <x:String>GlobalConstantsNamespace</x:String>
+      <x:String>System.Runtime.Serialization</x:String>
+      <x:String>UiPath.UIAutomationCore.Contracts</x:String>
+      <x:String>UiPath.UIAutomationNext.Enums</x:String>
+      <x:String>UiPath.UIAutomationNext.Models</x:String>
+      <x:String>UiPath.UIAutomationNext.Activities</x:String>
+      <x:String>UiPath.Shared.Activities</x:String>
+      <x:String>UiPath.Platform.ObjectLibrary</x:String>
+      <x:String>UiPath.Platform.SyncObjects</x:String>
+      <x:String>System.Reflection</x:String>
+      <x:String>System.Linq.Expressions</x:String>
+    </sco:Collection>
+  </TextExpression.NamespacesForImplementation>
+  <TextExpression.ReferencesForImplementation>
+    <sco:Collection x:TypeArguments="AssemblyReference">
+      <AssemblyReference>Microsoft.VisualBasic</AssemblyReference>
+      <AssemblyReference>mscorlib</AssemblyReference>
+      <AssemblyReference>PresentationCore</AssemblyReference>
+      <AssemblyReference>PresentationFramework</AssemblyReference>
+      <AssemblyReference>System</AssemblyReference>
+      <AssemblyReference>System.Activities</AssemblyReference>
+      <AssemblyReference>System.ComponentModel.TypeConverter</AssemblyReference>
+      <AssemblyReference>System.Core</AssemblyReference>
+      <AssemblyReference>System.Data</AssemblyReference>
+      <AssemblyReference>System.Data.Common</AssemblyReference>
+      <AssemblyReference>System.Data.DataSetExtensions</AssemblyReference>
+      <AssemblyReference>System.Drawing</AssemblyReference>
+      <AssemblyReference>System.Drawing.Common</AssemblyReference>
+      <AssemblyReference>System.Drawing.Primitives</AssemblyReference>
+      <AssemblyReference>System.Linq</AssemblyReference>
+      <AssemblyReference>System.Net.Mail</AssemblyReference>
+      <AssemblyReference>System.ObjectModel</AssemblyReference>
+      <AssemblyReference>System.Private.CoreLib</AssemblyReference>
+      <AssemblyReference>System.Xaml</AssemblyReference>
+      <AssemblyReference>System.Xml</AssemblyReference>
+      <AssemblyReference>System.Xml.Linq</AssemblyReference>
+      <AssemblyReference>UiPath.System.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.UiAutomation.Activities</AssemblyReference>
+      <AssemblyReference>WindowsBase</AssemblyReference>
+      <AssemblyReference>UiPath.Studio.Constants</AssemblyReference>
+      <AssemblyReference>System.Private.ServiceModel</AssemblyReference>
+      <AssemblyReference>System.Private.DataContractSerialization</AssemblyReference>
+      <AssemblyReference>System.Runtime.Serialization.Formatters</AssemblyReference>
+      <AssemblyReference>System.Runtime.Serialization.Primitives</AssemblyReference>
+      <AssemblyReference>UiPath.UIAutomationCore</AssemblyReference>
+      <AssemblyReference>UiPath.UIAutomationNext</AssemblyReference>
+      <AssemblyReference>UiPath.UIAutomationNext.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.OCR.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.Platform</AssemblyReference>
+      <AssemblyReference>System.Reflection.DispatchProxy</AssemblyReference>
+      <AssemblyReference>System.Reflection.TypeExtensions</AssemblyReference>
+      <AssemblyReference>System.Reflection.Metadata</AssemblyReference>
+      <AssemblyReference>System.Reflection.MetadataLoadContext</AssemblyReference>
+      <AssemblyReference>System.Console</AssemblyReference>
+      <AssemblyReference>System.Security.Permissions</AssemblyReference>
+      <AssemblyReference>System.Configuration.ConfigurationManager</AssemblyReference>
+      <AssemblyReference>System.ComponentModel</AssemblyReference>
+      <AssemblyReference>System.Memory</AssemblyReference>
+      <AssemblyReference>System.Private.Uri</AssemblyReference>
+      <AssemblyReference>System.Collections</AssemblyReference>
+      <AssemblyReference>System.Linq.Async</AssemblyReference>
+      <AssemblyReference>System.Collections.NonGeneric</AssemblyReference>
+      <AssemblyReference>System.Linq.Expressions</AssemblyReference>
+    </sco:Collection>
+  </TextExpression.ReferencesForImplementation>
+  <Sequence DisplayName="Main Sequence" sap:VirtualizedContainerService.HintSize="888.6666666666666,958.6666666666666" sap2010:WorkflowViewState.IdRef="Sequence_2">
+    <sap:WorkflowViewStateService.ViewState>
+      <scg:Dictionary x:TypeArguments="x:String, x:Object">
+        <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+      </scg:Dictionary>
+    </sap:WorkflowViewStateService.ViewState>
+    <uix:NApplicationCard DisplayName="Browser" HealingAgentBehavior="Job" sap:VirtualizedContainerService.HintSize="484,936" sap2010:WorkflowViewState.IdRef="NApplicationCard_1" InteractionMode="DebuggerApi" ScopeGuid="f1fd6044-ada4-417d-89a9-bcb6bc67c0e5">
+      <uix:NApplicationCard.Body>
+        <ActivityAction x:TypeArguments="x:Object">
+          <ActivityAction.Argument>
+            <DelegateInArgument x:TypeArguments="x:Object" Name="WSSessionData" />
+          </ActivityAction.Argument>
+          <Sequence DisplayName="Do" sap:VirtualizedContainerService.HintSize="450,694" sap2010:WorkflowViewState.IdRef="Sequence_1">
+            <Sequence.Variables>
+              <Variable x:TypeArguments="x:String" Name="ImageLogo" />
+            </Sequence.Variables>
+            <sap:WorkflowViewStateService.ViewState>
+              <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+              </scg:Dictionary>
+            </sap:WorkflowViewStateService.ViewState>
+            <ui:WaitUiElementAppear FoundElement="{x:Null}" WaitActive="{x:Null}" WaitVisible="{x:Null}" DisplayName="Find Element 'IMG'" sap:VirtualizedContainerService.HintSize="416,139.33333333333334" sap2010:WorkflowViewState.IdRef="WaitUiElementAppear_2">
+              <ui:WaitUiElementAppear.Target>
+                <ui:Target ClippingRegion="{x:Null}" Element="{x:Null}" Id="8bb6a259-26a9-4d19-8573-f71f63f6b207" InformativeScreenshot="ef1f710bbbf20801c78c49a7063cb025" Selector="&lt;webctrl tag='IMG' /&gt;">
+                  <ui:Target.TimeoutMS>
+                    <InArgument x:TypeArguments="x:Int32" />
+                  </ui:Target.TimeoutMS>
+                  <ui:Target.WaitForReady>
+                    <InArgument x:TypeArguments="ui:WaitForReady" />
+                  </ui:Target.WaitForReady>
+                </ui:Target>
+              </ui:WaitUiElementAppear.Target>
+            </ui:WaitUiElementAppear>
+            <ui:WaitUiElementAppear FoundElement="{x:Null}" WaitActive="{x:Null}" WaitVisible="{x:Null}" DisplayName="Find Element 'IMG'" sap:VirtualizedContainerService.HintSize="416,139.33333333333334" sap2010:WorkflowViewState.IdRef="WaitUiElementAppear_1">
+              <ui:WaitUiElementAppear.Target>
+                <ui:Target ClippingRegion="{x:Null}" Element="{x:Null}" Id="b0f4ab45-4ab4-4f87-b9b4-c1ae49980e8a" InformativeScreenshot="ef1f710bbbf20801c78c49a7063cb025" Selector="&lt;webctrl tag='IMG' /&gt;">
+                  <ui:Target.TimeoutMS>
+                    <InArgument x:TypeArguments="x:Int32" />
+                  </ui:Target.TimeoutMS>
+                  <ui:Target.WaitForReady>
+                    <InArgument x:TypeArguments="ui:WaitForReady" />
+                  </ui:Target.WaitForReady>
+                </ui:Target>
+              </ui:WaitUiElementAppear.Target>
+            </ui:WaitUiElementAppear>
+            <uix:NGetAttributeGeneric x:TypeArguments="x:String" Attribute="src" DisplayName="Get Attribute 'Classroom'" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="416,243.33333333333334" sap2010:WorkflowViewState.IdRef="NGetAttributeGeneric`1_1" Result="[ImageLogo]" ScopeIdentifier="f1fd6044-ada4-417d-89a9-bcb6bc67c0e5" Version="V5">
+              <uix:NGetAttributeGeneric.Target>
+                <uix:TargetAnchorable BrowserURL="classroom.google.com/u/0/h" CVScreenId="c6b27520-5054-48b9-888e-91c647925f5e" ContentHash="lJqCM_1n4k2RBiO7ixo8nw" CvElementArea="116, 168, 47, 42" CvType="Icon" DesignTimeRectangle="119, 168, 42, 42" ElementType="Icon" FuzzySelectorArgument="&lt;webctrl tag='IMG' type='' class='UAJaRc' aaname='Google Classroom' matching:class='fuzzy' fuzzylevel:class='0.0' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' /&gt;" Guid="83c4d3f3-1d8b-4678-a04a-849c23c3eb32" ImageBase64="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" InformativeScreenshot="dcb13d3a748f688cd28784c977dc0134.png" Reference="uB5FXLHEiEy0SHYthORRAg/ZvliNLtb-0CcBNiwzRFsag" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Home' /&gt;" SearchSteps="FuzzySelector, CV" Version="V6" Visibility="Interactive" WaitForReadyArgument="Interactive">
+                  <uix:TargetAnchorable.Anchors>
+                    <scg:List x:TypeArguments="uix:ITarget" Capacity="4">
+                      <uix:Target CVScreenId="c6b27520-5054-48b9-888e-91c647925f5e" CvTextArea="173, 171, 177, 33" CvTextArgument="Classroom" CvType="Text" DesignTimeRectangle="176, 165, 174, 48" ElementType="Text" FuzzySelectorArgument="&lt;webctrl aaname='Classroom' tag='SPAN' type='' class='y183Ub Pce5Kb dR850e' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' check:innerText='Classroom' /&gt;" Guid="bce11101-6b65-4b07-9187-aa92ee8d11a5" SearchSteps="FuzzySelector, CV" />
+                    </scg:List>
+                  </uix:TargetAnchorable.Anchors>
+                </uix:TargetAnchorable>
+              </uix:NGetAttributeGeneric.Target>
+            </uix:NGetAttributeGeneric>
+            <ui:MessageBox Caption="{x:Null}" ChosenButton="{x:Null}" AutoCloseAfter="00:00:00" DisplayName="Message Box" sap:VirtualizedContainerService.HintSize="416,112" sap2010:WorkflowViewState.IdRef="MessageBox_1" Text="[&quot;Image exists&quot;+ImageLogo.ToString]" />
+          </Sequence>
+        </ActivityAction>
+      </uix:NApplicationCard.Body>
+      <uix:NApplicationCard.TargetApp>
+        <uix:TargetApp Area="-11, -11, 1942, 1150" BrowserType="Chrome" ContentHash="fOD5N0Un_0aUv5w8pOlqWw" IconBase64="iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAC2SURBVDhPY/j//z9FmKGotCo9PbvgEDkYpJchKS37f3xyBlkYpJcBxgmPjv9v7+RGFAaphemDGwCSUFBUQcG6eoZgjC4OUkvQAJDG8xcugDG6IUQZsHz5iv/fv38HYxAbWY4+LgBhkEZ0zSBM0ICw8Mj/PT19/w8dOgzGILaHpw9xBiD7HR3PnDWbsAHYNMIwyDU4DYAlpNlz5+PELW2dYDVYExK5GGRAAhAfIBMnYM2ixOP/DADq4DbS7BYhvAAAAABJRU5ErkJggg==" InformativeScreenshot="3a0d8219a914ee1e251124d93d52d70c.jpg" Reference="uB5FXLHEiEy0SHYthORRAg/tgwTZgCCPk-DiOlAZYwrOQ" Selector="&lt;html app='chrome.exe' title='CSE-2022-CS19P21-ARPA -' /&gt;" Url="https://classroom.google.com/u/0/c/NzgyNjA5OTEyNzYy" Version="V2" />
+      </uix:NApplicationCard.TargetApp>
+    </uix:NApplicationCard>
+  </Sequence>
+</Activity>
